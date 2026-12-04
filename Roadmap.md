@@ -1,6 +1,6 @@
 ## In use today
 
-Release [1.0.1](https://github.com/loaderup/zoeller-aquanot-fit-local/releases/tag/1.0.1) provides read-only monitoring of the Fit 508 backup controller. It exposes live alarms, measurements, pump activity, poll health, and a diagnostics export for support. The verified configuration is the standalone **508-0014 on firmware 1.44**.
+Release [1.0.2](https://github.com/loaderup/zoeller-aquanot-fit-local/releases/tag/1.0.2) provides read-only monitoring of the Fit 508 backup controller. It exposes live alarms, measurements, pump activity, poll health, and a diagnostics export for support. The verified configuration is the standalone **508-0014 on firmware 1.44**.
 
 ## Next priorities
 
