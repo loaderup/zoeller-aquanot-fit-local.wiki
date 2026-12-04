@@ -14,7 +14,7 @@
 
 ## Share diagnostics
 
-As a Home Assistant administrator, open **AquaNot Diagnostics** in the sidebar and select **Download diagnostics**. The report includes firmware versions, connection states, and poll counts. It excludes network addresses, device identifiers, credentials, and raw telemetry.
+In AquaNot Fit Local 1.0.2 and later, go to **Settings → Devices & services → Zoeller AquaNot Fit Local** as a Home Assistant administrator. Open **Zoeller AquaNot Fit Local settings** or select the integration’s **Configure** gear, then choose **Download diagnostics**. The report includes firmware versions, connection states, and poll counts. It excludes network addresses, device identifiers, credentials, and raw telemetry.
 
 When [opening an issue](https://github.com/loaderup/zoeller-aquanot-fit-local/issues), include the controller model and firmware, the Home Assistant and integration versions, and the export if available. Leave private network details out of public reports.
 
