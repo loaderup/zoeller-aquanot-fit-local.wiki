@@ -2,7 +2,7 @@ Zoeller AquaNot Fit Local is a read-only Home Assistant integration for the Aqua
 
 ## Project status
 
-- **Stable release** · [1.0.1](https://github.com/loaderup/zoeller-aquanot-fit-local/releases/tag/1.0.1)
+- **Stable release** · [1.0.2](https://github.com/loaderup/zoeller-aquanot-fit-local/releases/tag/1.0.2)
 - **Home Assistant** · 2026.11.0 or later
 - **Verified hardware** · Standalone AquaNot Fit 508-0014 on firmware 1.44
 - **Catalog listing** · [Submission #15572](https://github.com/hacs/default/pull/15572) was open as of December 4, 2026. You can install the integration through Marketplace’s **Add from link** while it is in review.
